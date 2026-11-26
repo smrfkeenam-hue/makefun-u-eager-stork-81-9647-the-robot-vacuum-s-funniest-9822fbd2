@@ -6,7 +6,7 @@
 
 One line, at most 120 characters: the excuse a robot vacuum gives for missing a spot.
 
-**Entry:** "I didn't miss that spot — I mapped your cat as a wall and legally cannot cross it. Blame the map, not me."
+**Entry:** "I mapped your cat as a load-bearing wall. Removing it voids my warranty, so that spot stays dirty."
 
 ## Competition
 
